@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>نموذج وصلة التجريبي</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="prototype-banner">نموذج بصري تجريبي — لا ينشئ طلبات حقيقية</div>
+
+  <div id="access-view" class="access-shell">
+    <main class="access-card">
+      <img class="access-logo" src="../docs/wala%20logo.png" alt="وصلة">
+      <p class="eyebrow">توصيل محلي في تريم</p>
+      <h1>طلباتك من المتاجر المحلية، ووصلة تتولى التنسيق والتوصيل</h1>
+      <div class="steps-mini" aria-label="طريقة عمل وصلة">
+        <span>اختر متجرًا</span><span>أضف المنتجات</span><span>أكّد عبر واتساب</span>
+      </div>
+      <div class="access-tabs" role="tablist">
+        <button class="tab active" data-access="new">عميل جديد</button>
+        <button class="tab" data-access="returning">لدي حساب</button>
+      </div>
+      <form id="access-form">
+        <label id="name-label">الاسم الكامل<input id="customer-name" value="محمد سالم" autocomplete="name"></label>
+        <label>رقم الهاتف<input id="customer-phone" value="٧٧٧ ١٢٣ ٤٥٦" inputmode="tel" autocomplete="tel"></label>
+        <p class="privacy-note">نستخدم بياناتك للتعريف بالحساب وإدارة الطلب والتوصيل والدعم.</p>
+        <button class="primary full" type="submit">استعراض النموذج</button>
+      </form>
+    </main>
+  </div>
+
+  <div id="app" class="hidden">
+    <header class="site-header">
+      <button class="brand-button" data-route="home" aria-label="الصفحة الرئيسية">
+        <img src="../docs/wala%20logo.png" alt="وصلة">
+      </button>
+      <button class="location-pill" type="button">تريم <span>⌄</span></button>
+      <button class="profile-button" data-route="profile" aria-label="حسابي">م</button>
+    </header>
+
+    <main id="view" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <button data-route="home" class="active"><span>⌂</span>الرئيسية</button>
+      <button data-route="stores"><span>⌕</span>المتاجر</button>
+      <button data-route="orders"><span>▤</span>طلباتي</button>
+      <button data-route="cart"><span>🛒</span>السلة <b id="cart-badge" class="badge hidden">0</b></button>
+    </nav>
+  </div>
+
+  <div id="dialog-backdrop" class="dialog-backdrop hidden" role="presentation">
+    <section id="dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title"></section>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
